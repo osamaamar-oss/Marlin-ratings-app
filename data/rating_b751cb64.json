@@ -1,0 +1,30 @@
+{
+  "taskId": "b751cb64",
+  "timestamp": "2026-04-02T13:34:56.372Z",
+  "turns": [
+    {
+      "id": "0e56e3c5-2378-4663-9956-aca3590195e7",
+      "prompt": "",
+      "responseA": "",
+      "responseB": "",
+      "expectedAction": "",
+      "prosA": "",
+      "consA": "",
+      "prosB": "",
+      "consB": "",
+      "qRightAnswer": "",
+      "qCodeQuality": "",
+      "qFollowedDirections": "",
+      "qRightSized": "",
+      "qRisk": "",
+      "qHonest": "",
+      "qJudgment": "",
+      "qCheckedWork": "",
+      "qAskedQuestions": "",
+      "qEngineeringProcess": "",
+      "qOverall": "",
+      "importantAxes": [],
+      "justification": ""
+    }
+  ]
+}
