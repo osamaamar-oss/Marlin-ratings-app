@@ -1,0 +1,34 @@
+{
+  "taskId": "a697e046",
+  "timestamp": "2026-04-02T13:28:23.480Z",
+  "turns": [
+    {
+      "id": "452ae802-e5eb-490b-a8c7-8d1fd2e3feb8",
+      "prompt": "test",
+      "responseA": "testtest",
+      "responseB": "test",
+      "expectedAction": "test",
+      "prosA": "test",
+      "consA": "test",
+      "prosB": "test",
+      "consB": "test",
+      "qRightAnswer": "ʙ-4",
+      "qCodeQuality": "ʙ-4",
+      "qFollowedDirections": "ᴀ-3",
+      "qRightSized": "ᴀ-3",
+      "qRisk": "ᴀ-3",
+      "qHonest": "ᴀ-3",
+      "qJudgment": "ᴀ-3",
+      "qCheckedWork": "ᴀ-3",
+      "qAskedQuestions": "ᴀ-3",
+      "qEngineeringProcess": "ᴀ-3",
+      "qOverall": "ᴀ-3",
+      "importantAxes": [
+        "Followed Directions",
+        "Code Quality",
+        "Engineering Process"
+      ],
+      "justification": "test"
+    }
+  ]
+}
