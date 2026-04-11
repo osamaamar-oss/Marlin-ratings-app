@@ -1,5 +1,9 @@
 import React from 'react';
 
+/**
+ * ImportantAxesSelector allows users to select up to 3 evaluation axes
+ * that most influenced their overall preference rating.
+ */
 export const AXES = [
   "Right Answer", "Code Quality", "Followed Directions", "Right-Sized",
   "Managed Risk", "Honesty", "Professional Judgment", "Verified Work",
