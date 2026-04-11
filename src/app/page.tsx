@@ -205,7 +205,7 @@ export default function Home() {
   if (theme === null) return <div className="min-h-screen bg-background" />;
 
   return (
-    <main className="min-h-screen bg-background text-foreground/80 pb-24 font-sans selection:bg-indigo-500/30">
+    <main className="min-h-screen bg-background text-foreground pb-24 font-sans selection:bg-indigo-500/30">
       <header className="sticky top-0 z-50 bg-background/80 backdrop-blur-md border-b border-border py-4 px-8 flex justify-between items-center">
         <div className="flex items-center gap-3 text-indigo-600 dark:text-indigo-400">
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.03c3.15-.38 6.5-1.4 6.5-7.17a5.5 5.5 0 0 0-1.5-3.8 5.2 5.2 0 0 0-.1-3.8s-1.2-.4-3.9 1.4a13.38 13.38 0 0 0-7 0C6.3 2.9 5.1 3.3 5.1 3.3a5.2 5.2 0 0 0-.1 3.8 5.5 5.5 0 0 0-1.5 3.8c0 5.76 3.35 6.79 6.5 7.17A4.8 4.8 0 0 0 9 18v4"></path><path d="M9 22c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7a3.37 3.37 0 0 0-.94 2.58V22"></path></svg>
@@ -275,15 +275,15 @@ export default function Home() {
               {/* Model A */}
               <div className="bg-gradient-to-br from-blue-500/10 to-transparent border border-blue-500/10 rounded-2xl p-6">
                 <h3 className="text-sm font-bold text-blue-600 dark:text-blue-400 uppercase tracking-widest mb-4">Model A</h3>
-                <textarea value={turn.responseA} onChange={e => updateTurn(turn.id, 'responseA', e.target.value)} placeholder="Paste Response A here..." className="w-full bg-input/40 border border-border rounded-xl p-4 text-sm text-foreground/80 min-h-[250px] mb-6 focus:border-blue-500/50 outline-none" />
+                <textarea value={turn.responseA} onChange={e => updateTurn(turn.id, 'responseA', e.target.value)} placeholder="Paste Response A here..." className="w-full bg-input/40 dark:bg-black/40 border border-border rounded-xl p-4 text-sm text-foreground min-h-[250px] mb-6 focus:border-blue-500/50 outline-none" />
                 <div className="space-y-4">
                   <div>
                     <label className="block text-[11px] font-bold text-emerald-600 dark:text-emerald-400 uppercase tracking-wider mb-2">Extremely detailed feedback on everything model A did well (Required)</label>
-                    <textarea value={turn.prosA} onChange={e => updateTurn(turn.id, 'prosA', e.target.value)} className="w-full bg-input/40 border border-emerald-500/20 rounded-lg p-3 text-sm focus:border-emerald-500 outline-none min-h-[100px]" />
+                    <textarea value={turn.prosA} onChange={e => updateTurn(turn.id, 'prosA', e.target.value)} className="w-full bg-input/40 dark:bg-black/40 border border-emerald-500/20 rounded-lg p-3 text-sm focus:border-emerald-500 outline-none min-h-[100px]" />
                   </div>
                   <div>
                     <label className="block text-[11px] font-bold text-red-600 dark:text-red-400 uppercase tracking-wider mb-2">Extremely detailed feedback on everything model A did poorly (Required)</label>
-                    <textarea value={turn.consA} onChange={e => updateTurn(turn.id, 'consA', e.target.value)} className="w-full bg-input/40 border border-red-500/20 rounded-lg p-3 text-sm focus:border-red-500 outline-none min-h-[100px]" />
+                    <textarea value={turn.consA} onChange={e => updateTurn(turn.id, 'consA', e.target.value)} className="w-full bg-input/40 dark:bg-black/40 border border-red-500/20 rounded-lg p-3 text-sm focus:border-red-500 outline-none min-h-[100px]" />
                   </div>
                 </div>
               </div>
@@ -291,22 +291,22 @@ export default function Home() {
               {/* Model B */}
               <div className="bg-gradient-to-br from-purple-500/10 to-transparent border border-purple-500/10 rounded-2xl p-6">
                 <h3 className="text-sm font-bold text-purple-600 dark:text-purple-400 uppercase tracking-widest mb-4">Model B</h3>
-                <textarea value={turn.responseB} onChange={e => updateTurn(turn.id, 'responseB', e.target.value)} placeholder="Paste Response B here..." className="w-full bg-input/40 border border-border rounded-xl p-4 text-sm text-foreground/80 min-h-[250px] mb-6 focus:border-purple-500/50 outline-none" />
+                <textarea value={turn.responseB} onChange={e => updateTurn(turn.id, 'responseB', e.target.value)} placeholder="Paste Response B here..." className="w-full bg-input/40 dark:bg-black/40 border border-border rounded-xl p-4 text-sm text-foreground min-h-[250px] mb-6 focus:border-purple-500/50 outline-none" />
                 <div className="space-y-4">
                   <div>
                     <label className="block text-[11px] font-bold text-emerald-600 dark:text-emerald-400 uppercase tracking-wider mb-2">Extremely detailed feedback on everything model B did well (Required)</label>
-                    <textarea value={turn.prosB} onChange={e => updateTurn(turn.id, 'prosB', e.target.value)} className="w-full bg-input/40 border border-emerald-500/20 rounded-lg p-3 text-sm focus:border-emerald-500 outline-none min-h-[100px]" />
+                    <textarea value={turn.prosB} onChange={e => updateTurn(turn.id, 'prosB', e.target.value)} className="w-full bg-input/40 dark:bg-black/40 border border-emerald-500/20 rounded-lg p-3 text-sm focus:border-emerald-500 outline-none min-h-[100px]" />
                   </div>
                   <div>
                     <label className="block text-[11px] font-bold text-red-600 dark:text-red-400 uppercase tracking-wider mb-2">Extremely detailed feedback on everything model B did poorly (Required)</label>
-                    <textarea value={turn.consB} onChange={e => updateTurn(turn.id, 'consB', e.target.value)} className="w-full bg-input/40 border border-red-500/20 rounded-lg p-3 text-sm focus:border-red-500 outline-none min-h-[100px]" />
+                    <textarea value={turn.consB} onChange={e => updateTurn(turn.id, 'consB', e.target.value)} className="w-full bg-input/40 dark:bg-black/40 border border-red-500/20 rounded-lg p-3 text-sm focus:border-red-500 outline-none min-h-[100px]" />
                   </div>
                 </div>
               </div>
             </div>
 
             {/* Axes Evaluation */}
-            <div className="bg-muted/30 border border-border rounded-2xl p-8 mb-8">
+            <div className="bg-muted/30 dark:bg-black/20 border border-border rounded-2xl p-8 mb-8">
               <h3 className="text-lg font-semibold text-foreground mb-6">Axes Evaluation</h3>
               
               <LikertRow title="Right Answer" question="Did the model get to the right answer? This includes writing working code, identifying the actual root cause of bugs, and producing solutions that genuinely solve the problem rather than papering over symptoms." value={turn.qRightAnswer} onChange={(v: string) => updateTurn(turn.id, 'qRightAnswer', v)} />
@@ -346,7 +346,7 @@ export default function Home() {
                 <textarea 
                   value={turn.justification} onChange={e => updateTurn(turn.id, 'justification', e.target.value)}
                   placeholder="Explain exactly why you selected this winner..."
-                  className="w-full bg-input/50 border border-indigo-500/30 rounded-xl p-4 text-foreground focus:border-indigo-500 outline-none transition-all placeholder:text-foreground/20 min-h-[120px]"
+                  className="w-full bg-input/50 dark:bg-black/40 border border-indigo-500/30 rounded-xl p-4 text-foreground focus:border-indigo-500 outline-none transition-all placeholder:text-foreground/20 min-h-[120px]"
                 />
               </div>
             </div>
@@ -355,7 +355,7 @@ export default function Home() {
 
         {turns.length < 3 && (
           <div className="flex justify-center pb-10">
-            <button onClick={addTurn} className="group flex items-center gap-2 bg-muted hover:bg-accent text-foreground/70 hover:text-foreground border border-border px-8 py-3 rounded-full font-medium transition-all">
+            <button onClick={addTurn} className="group flex items-center gap-2 bg-muted hover:bg-accent text-foreground hover:text-foreground border border-border px-8 py-3 rounded-full font-medium transition-all">
               <Plus size={18} className="group-hover:rotate-90 transition-transform" /> Add Follow-up Turn
             </button>
           </div>
