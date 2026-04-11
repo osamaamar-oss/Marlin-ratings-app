@@ -90,8 +90,8 @@ export async function POST(req: Request) {
       url: createPrData.html_url 
     });
   } catch (error: unknown) {
-    const message = error instanceof Error ? error.message : 'Internal server error';
     console.error('Submit PR error:', error);
+    const message = error instanceof Error ? error.message : 'Internal server error';
     return NextResponse.json({ error: message }, { status: 500 });
   }
 }
