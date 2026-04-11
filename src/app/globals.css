@@ -2,7 +2,34 @@
 @tailwind components;
 @tailwind utilities;
 
-body {
-  background-color: #0A0A0A;
-  color: #fff;
+:root {
+  --background: #f1f5f9;
+  --foreground: #0f172a;
+  --card: #ffffff;
+  --card-foreground: #0f172a;
+  --border: #cbd5e1;
+  --input: #ffffff;
+  --muted: #e2e8f0;
+  --muted-foreground: #475569;
+  --accent: #cbd5e1;
+  --accent-foreground: #0f172a;
+}
+
+.dark {
+  --background: #0a0a0a;
+  --foreground: #f8fafc;
+  --card: #121212;
+  --card-foreground: #f8fafc;
+  --border: rgba(255, 255, 255, 0.1);
+  --input: #0a0a0a;
+  --muted: #1a1a1a;
+  --muted-foreground: #94a3b8;
+  --accent: #1e293b;
+  --accent-foreground: #f8fafc;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
 }
